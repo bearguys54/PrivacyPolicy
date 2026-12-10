@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tower Bloxx Translations · KTS Digital</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/localization/editor.css">
+  <script type="module" src="/localization/editor.mjs"></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="/"><span class="brand-mark">K</span>KTS Digital</a>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="title">
+        <h1 id="title">Tower Bloxx translations</h1>
+        <p class="hero-copy">Edit the translations below, download the CSV, then replace <code>localization/default.csv</code> in GitHub to publish your changes.</p>
+      </section>
+      <section class="editor" aria-label="Translation editor">
+        <div class="editor-actions">
+          <button id="add" type="button" disabled>Add key</button>
+          <button id="download" type="button" disabled>Download CSV</button>
+          <a href="/localization/default.csv">View hosted CSV</a>
+          <a href="https://github.com/bearguys54/PrivacyPolicy/edit/main/localization/default.csv">Open in GitHub</a>
+        </div>
+        <p id="status" role="status">Loading translations…</p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Translations">
+          <table id="translations" hidden><thead></thead><tbody></tbody></table>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
