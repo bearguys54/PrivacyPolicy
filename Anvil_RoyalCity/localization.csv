@@ -1,5 +1,5 @@
-﻿<version:0.1a,time:2026-12-10T20:15:55.464Z>Key,en,vi,nl,fr,pt,ru,es-ES
-build,Build,Chơi,Build,Build,Build,Build,Build
+﻿<version:0.1a,time:2026-12-10T21:24:35.248Z>Key,en,vi,nl,fr,pt,ru,es-ES
+build,Build,Chơi,Bouw,Construire,Construir,Строить,Construir
 building_number,No.{0},Số {0},Nr. {0},N° {0},Nº {0},№ {0},N.º {0}
 coming_soon,Coming Soon,Sắp ra mắt,Binnenkort,Bientôt,Em breve,Скоро,Próximamente
 full,Full,Đầy,Vol,Plein,Cheio,Полный,Lleno
@@ -332,6 +332,85 @@ shop_entry_steadiness,Steadiness,Độ vững,Standvastigheid,Stabilité,Firmeza
 shop_duration_hours,{0}h,{0} giờ,{0} u,{0} h,{0} h,{0} ч,{0} h
 shop_duration_minutes,{0}m,{0} phút,{0} min,{0} min,{0} min,{0} мин,{0} min
 shop_duration_seconds,{0}s,{0} giây,{0} sec,{0} s,{0} s,{0} сек,{0} s
-pre_booster_timer_description,Increase 50% combo duration,Tăng 50% thời gian duy trì combo.,,,,,
-pre_booster_accuration_description,Perfect zone 5% to 10%.,Mở rộng vùng Hoàn hảo từ 5% lên 10%.,,,,,
-pre_booster_stability_description,Tower sway -50%.,Giảm 50% độ rung lắc của tháp.,,,,,
+pre_booster_timer_description,Increase 50% combo duration,Tăng 50% thời gian duy trì combo.,Combo duurt 50% langer.,Durée du combo +50 %.,Duração do combo +50%.,Длительность комбо +50%.,Duración del combo +50 %.
+pre_booster_accuration_description,Perfect zone 5% to 10%.,Mở rộng vùng Hoàn hảo từ 5% lên 10%.,Perfectzone van 5% naar 10%.,Zone parfaite de 5 % à 10 %.,Zona perfeita de 5% para 10%.,Зона «Идеально» с 5% до 10%.,Zona perfecta del 5 % al 10 %.
+pre_booster_stability_description,Tower sway -50%.,Giảm 50% độ rung lắc của tháp.,Toren wiebelt 50% minder.,Balancement réduit de 50 %.,Oscilação da torre -50%.,Раскачивание башни −50%.,Balanceo de la torre −50 %.
+building_details,Building details:,Chi tiết công trình:,Gebouwdetails:,Détails du bâtiment :,Detalhes do prédio:,Сведения о здании:,Detalles del edificio:
+compatible_buildings,Compatible Buildings,Công trình phù hợp,Geschikte gebouwen,Bâtiments compatibles,Prédios compatíveis,Подходящие здания,Edificios compatibles
+replace_with,Replace With:,Thay bằng:,Vervangen door:,Remplacer par :,Substituir por:,Заменить на:,Sustituir por:
+building_info_population,Population,Dân số,Bevolking,Population,População,Население,Población
+building_info_floors,Floors,Số tầng,Verdiepingen,Étages,Andares,Этажи,Pisos
+building_info_perfection,Perfection,Độ hoàn hảo,Perfectie,Perfection,Perfeição,Точность,Perfección
+building_completed_on,Completed on {0},Hoàn thành ngày {0},Voltooid op {0},Terminé le {0},Concluído em {0},Завершено {0},Terminado el {0}
+building_name_blue_l1,Small High-Rise,Cao ốc nhỏ,Kleine hoogbouw,Petit immeuble,Prédio alto pequeno,Малая высотка,Edificio alto pequeño
+building_name_blue_l2,High-Rise,Cao ốc,Hoogbouw,Immeuble haut,Prédio alto,Высотка,Edificio alto
+building_name_blue_l3,Large High-Rise,Cao ốc lớn,Grote hoogbouw,Grand immeuble,Prédio alto grande,Большая высотка,Edificio alto grande
+building_name_blue_l4,Tall High-Rise,Cao ốc cao tầng,Extra hoge hoogbouw,Immeuble très haut,Prédio muito alto,Высокая высотка,Edificio muy alto
+building_name_red_l1,Small Tower,Tháp nhỏ,Kleine toren,Petite tour,Torre pequena,Малая башня,Torre pequeña
+building_name_red_l2,Tower,Tháp,Toren,Tour,Torre,Башня,Torre
+building_name_red_l3,Tall Tower,Tháp cao,Hoge toren,Haute tour,Torre alta,Высокая башня,Torre alta
+building_name_red_l4,Grand Tower,Tháp lớn,Grote toren,Grande tour,Grande torre,Большая башня,Gran torre
+building_name_green_l1,Skyline Tower,Tháp chân trời,Skylinetoren,Tour de l’horizon,Torre do Horizonte,Башня горизонта,Torre del Horizonte
+building_name_green_l2,Landmark Tower,Tháp biểu tượng,Icoontoren,Tour emblématique,Torre icônica,Знаковая башня,Torre emblemática
+building_name_green_l3,Skyscraper,Nhà chọc trời,Wolkenkrabber,Gratte-ciel,Arranha-céu,Небоскрёб,Rascacielos
+building_name_green_l4,Grand Skyscraper,Nhà chọc trời lớn,Grote wolkenkrabber,Grand gratte-ciel,Grande arranha-céu,Большой небоскрёб,Gran rascacielos
+building_name_yellow_l1,Giant Skyscraper,Nhà chọc trời khổng lồ,Reuzenwolkenkrabber,Gratte-ciel géant,Arranha-céu gigante,Гигантский небоскрёб,Rascacielos gigante
+building_name_yellow_l2,Supertall Skyscraper,Nhà chọc trời siêu cao,Superhoge wolkenkrabber,Gratte-ciel superhaut,Arranha-céu superalto,Сверхвысокий небоскрёб,Rascacielos superalto
+building_name_yellow_l3,Megatall Skyscraper,Nhà chọc trời cực cao,Megahoge wolkenkrabber,Gratte-ciel mégahaut,Arranha-céu mega-alto,Мегавысокий небоскрёб,Rascacielos megaalto
+building_name_yellow_l4,Gigatall Tower,Tháp siêu cao,Gigahoge toren,Tour gigahaute,Torre giga-alta,Гигавысокая башня,Torre gigaalta
+building_name_purple_l1,Colossal Tower,Tháp khổng lồ,Kolossale toren,Tour colossale,Torre colossal,Колоссальная башня,Torre colosal
+building_name_purple_l2,Sky-Piercing Tower,Tháp xuyên trời,Hemelprikkende toren,Tour perce-ciel,Torre fura-céu,Башня до небес,Torre rompe cielos
+building_name_purple_l3,Stratosphere Tower,Tháp tầng bình lưu,Stratosfeertoren,Tour stratosphérique,Torre estratosférica,Башня стратосферы,Torre estratosférica
+building_name_purple_l4,Orbital Tower,Tháp quỹ đạo,Orbitale toren,Tour orbitale,Torre orbital,Орбитальная башня,Torre orbital
+city_map_visit,Visit,Ghé thăm,Bezoek,Visiter,Visitar,Посетить,Visitar
+city_map_watch_ad,Watch an ad to unlock,Xem quảng cáo để mở khóa,Kijk een advertentie om te openen,Regarder une pub pour débloquer,Veja um anúncio para desbloquear,Посмотрите рекламу для открытия,Mira un anuncio para desbloquear
+city_map_unlock_level,Unlock at level {0},Mở khóa ở cấp {0},Open bij niveau {0},Débloqué au niveau {0},Libera no nível {0},Откроется на уровне {0},Se abre al nivel {0}
+city_map_unlock_with_ad,"Reach City Level {0}
+or watch an ad to unlock early","Đạt cấp thành phố {0}
+hoặc xem quảng cáo để mở sớm","Bereik stadsniveau {0}
+of kijk een advertentie","Atteignez le niveau de ville {0}
+ou regardez une pub","Chegue ao nível {0} da cidade
+ou veja um anúncio","Достигните уровня города {0}
+или посмотрите рекламу","Alcanza el nivel {0} de ciudad
+o mira un anuncio"
+city_map_ad_incomplete,Ad did not complete. Please try again.,Quảng cáo chưa hoàn tất. Hãy thử lại.,Advertentie niet voltooid. Probeer opnieuw.,Pub inachevée. Réessayez.,Anúncio incompleto. Tente de novo.,Реклама не завершена. Повторите попытку.,Anuncio incompleto. Inténtalo de nuevo.
+city_map_name_newyork,New York,New York,New York,New York,Nova York,Нью-Йорк,Nueva York
+city_map_name_paris,Paris,Paris,Parijs,Paris,Paris,Париж,París
+city_map_name_hanoi,Hanoi,Hà Nội,Hanoi,Hanoï,Hanói,Ханой,Hanói
+city_map_district_newyork_brooklyn,Brooklyn,Brooklyn,Brooklyn,Brooklyn,Brooklyn,Бруклин,Brooklyn
+city_map_district_newyork_manhattan,Manhattan,Manhattan,Manhattan,Manhattan,Manhattan,Манхэттен,Manhattan
+city_map_district_newyork_queens,Queens,Queens,Queens,Queens,Queens,Куинс,Queens
+city_map_district_newyork_thebronx,The Bronx,Bronx,The Bronx,Le Bronx,Bronx,Бронкс,El Bronx
+city_map_district_newyork_statenisland,Staten Island,Đảo Staten,Staten Island,Staten Island,Ilha Staten,Статен-Айленд,Isla Staten
+city_map_district_newyork_rooseveltisland,Roosevelt Island,Đảo Roosevelt,Roosevelt Island,Île Roosevelt,Ilha Roosevelt,Остров Рузвельта,Isla Roosevelt
+city_map_district_paris_saintgermain,Saint-Germain,Saint-Germain,Saint-Germain,Saint-Germain,Saint-Germain,Сен-Жермен,Saint-Germain
+city_map_district_paris_montmartre,Montmartre,Montmartre,Montmartre,Montmartre,Montmartre,Монмартр,Montmartre
+city_map_district_paris_lemarais,Le Marais,Le Marais,Le Marais,Le Marais,Le Marais,Маре,Le Marais
+city_map_district_paris_latinquarter,Latin Quarter,Khu phố Latinh,Quartier Latin,Quartier latin,Bairro Latino,Латинский квартал,Barrio Latino
+city_map_district_paris_iledelacite,Île de la Cité,Đảo Île de la Cité,Île de la Cité,Île de la Cité,Ilha da Cité,Остров Сите,Isla de la Cité
+city_map_district_paris_champselysees,Champs-Élysées,Champs-Élysées,Champs-Élysées,Champs-Élysées,Champs-Élysées,Елисейские Поля,Campos Elíseos
+booster_hammer_description,"Straighten the top 5 floors.
+Every fixed floor is a combo!","Chỉnh thẳng 5 tầng trên cùng.
+Mỗi tầng sửa được tính vào combo!","Zet de bovenste 5 verdiepingen recht.
+Elke herstelde verdieping telt voor je combo!","Redressez les 5 derniers étages.
+Chaque étage réparé compte pour le combo !","Endireite os 5 andares do topo.
+Cada andar corrigido conta para o combo!","Выровняйте 5 верхних этажей.
+Каждый исправленный этаж засчитывается в комбо!","Endereza los 5 pisos superiores.
+¡Cada piso corregido cuenta para el combo!"
+booster_blocker_description,Refill all your lost blocks.,Khôi phục mọi khối đã mất.,Vul al je verloren blokken aan.,Récupérez tous vos blocs perdus.,Recupere todos os blocos perdidos.,Верните все потерянные блоки.,Recupera todos los bloques perdidos.
+booster_clock_description,"+5 seconds of combo time.
+Drops won't break your combo while it runs.","Thêm 5 giây combo.
+Khối rơi không làm mất combo trong thời gian này.","+5 seconden combotijd.
+Vallende blokken breken je combo zolang de klok loopt.","+5 secondes de combo.
+Les chutes ne cassent pas le combo pendant ce temps.","+5 segundos de combo.
+Quedas não quebram o combo durante o efeito.","+5 секунд к комбо.
+Падения не сбрасывают комбо, пока действует эффект.","+5 segundos de combo.
+Las caídas no rompen el combo mientras dura el efecto."
+booster_steadiness_description,"The tower stops swaying for 10 seconds.
+Uses add up.","Tháp ngừng lắc trong 10 giây.
+Dùng thêm sẽ cộng dồn thời gian.","De toren stopt 10 seconden met wiebelen.
+Elke inzet verlengt de duur.","La tour ne tangue plus pendant 10 secondes.
+Les durées se cumulent.","A torre para de balançar por 10 segundos.
+Os usos acumulam duração.","Башня не качается 10 секунд.
+Длительность суммируется.","La torre deja de balancearse durante 10 segundos.
+La duración se acumula."
