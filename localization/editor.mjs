@@ -73,14 +73,32 @@ async function start() {
     const response = await fetch(new URL("./default.csv", import.meta.url), { cache: "no-cache" });
     if (!response.ok) throw new Error("Could not load CSV (HTTP " + response.status + ").");
     const [header, ...rows] = parseCsv(await response.text());
+    table.style.minWidth = `${header.length * 6.5 + 9.5}rem`;
     const headings = table.tHead.insertRow();
-    for (const column of [...header, "Actions"]) {
+    for (const column of ["Order", ...header, "Actions"]) {
       const heading = document.createElement("th");
       heading.scope = "col";
       heading.textContent = column;
+      if (column === "Order") heading.className = "row-controls";
+      if (column === "Actions") heading.className = "row-actions";
       headings.append(heading);
     }
     const body = table.tBodies[0];
+    const nativeSizing = CSS.supports("field-sizing", "content");
+    let draggedRow;
+    let dropRow;
+
+    function fitField(field) {
+      if (nativeSizing) return;
+      field.style.height = "auto";
+      const borders = field.offsetHeight - field.clientHeight;
+      field.style.height = `${field.scrollHeight + borders}px`;
+    }
+
+    function clearDrop() {
+      dropRow?.classList.remove("drop-before", "drop-after");
+      dropRow = null;
+    }
 
     function markDirty() {
       dirty = true;
@@ -89,17 +107,62 @@ async function start() {
 
     function addRow(values) {
       const row = body.insertRow();
+      const controls = document.createElement("div");
+      controls.className = "row-buttons";
+      row.insertCell().append(controls);
+      const handle = document.createElement("span");
+      handle.className = "drag-handle";
+      handle.textContent = "⠿";
+      handle.title = "Drag to reorder";
+      handle.setAttribute("aria-hidden", "true");
+      handle.draggable = true;
+      handle.addEventListener("dragstart", event => {
+        draggedRow = row;
+        event.dataTransfer.effectAllowed = "move";
+        event.dataTransfer.setData("text/plain", String(row.sectionRowIndex));
+        event.dataTransfer.setDragImage(row, 12, 12);
+        row.classList.add("dragging");
+      });
+      handle.addEventListener("dragend", () => {
+        row.classList.remove("dragging");
+        draggedRow = null;
+        clearDrop();
+      });
+      controls.append(handle);
+
+      for (const [symbol, direction] of [["↑", "up"], ["↓", "down"]]) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "row-button";
+        button.textContent = symbol;
+        button.setAttribute("aria-label", `Move row ${direction}`);
+        button.addEventListener("click", () => {
+          const neighbor = direction === "up" ? row.previousElementSibling : row.nextElementSibling;
+          if (!neighbor) return;
+          if (direction === "up") neighbor.before(row);
+          else neighbor.after(row);
+          button.focus();
+          markDirty();
+        });
+        controls.append(button);
+      }
+
       const fields = values.map((value, index) => {
         const field = document.createElement("textarea");
         field.value = value;
-        field.rows = 2;
+        field.rows = 1;
         field.setAttribute("aria-label", header[index] + " for " + (values[0] || "new key"));
-        field.addEventListener("input", markDirty);
+        field.addEventListener("input", () => {
+          fitField(field);
+          markDirty();
+        });
         row.insertCell().append(field);
+        if (!table.hidden) fitField(field);
         return field;
       });
       const remove = document.createElement("button");
       remove.type = "button";
+      remove.className = "row-button";
       remove.textContent = "Remove";
       remove.setAttribute("aria-label", "Remove " + (values[0] || "new key"));
       remove.addEventListener("click", () => {
@@ -110,8 +173,44 @@ async function start() {
       return fields[0];
     }
 
+    body.addEventListener("dragover", event => {
+      if (!draggedRow) return;
+      const row = event.target.closest("tr");
+      if (!row || row === draggedRow) {
+        clearDrop();
+        return;
+      }
+      event.preventDefault();
+      event.dataTransfer.dropEffect = "move";
+      const bounds = row.getBoundingClientRect();
+      clearDrop();
+      dropRow = row;
+      row.classList.add(event.clientY < bounds.top + bounds.height / 2 ? "drop-before" : "drop-after");
+    });
+    body.addEventListener("dragleave", event => {
+      if (!body.contains(event.relatedTarget)) clearDrop();
+    });
+    body.addEventListener("drop", event => {
+      if (!draggedRow || !dropRow) return;
+      event.preventDefault();
+      if (dropRow.classList.contains("drop-before")) dropRow.before(draggedRow);
+      else dropRow.after(draggedRow);
+      clearDrop();
+      markDirty();
+    });
+
     for (const row of rows) addRow(row);
     table.hidden = false;
+    if (!nativeSizing) {
+      const fitFields = () => body.querySelectorAll("textarea").forEach(fitField);
+      fitFields();
+      let width = table.clientWidth;
+      new ResizeObserver(() => {
+        if (width === table.clientWidth) return;
+        width = table.clientWidth;
+        fitFields();
+      }).observe(table);
+    }
     add.disabled = download.disabled = false;
     status.textContent = rows.length + " translation " + (rows.length === 1 ? "key" : "keys") + " loaded.";
     add.addEventListener("click", () => {
