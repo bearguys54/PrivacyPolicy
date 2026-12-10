@@ -1,3 +1,22 @@
+export function parseLocalization(text) {
+  if (text.startsWith("\uFEFF")) text = text.slice(1);
+  const metadata = new Map();
+  if (text.startsWith("<")) {
+    const end = text.indexOf(">");
+    if (end < 0) throw new Error("Localization metadata is missing its closing >.");
+
+    for (const field of text.slice(1, end).split(",")) {
+      const separator = field.indexOf(":");
+      if (separator <= 0) throw new Error("Invalid localization metadata field.");
+      const key = decodeURIComponent(field.slice(0, separator));
+      if (metadata.has(key)) throw new Error("Duplicate localization metadata field: " + key);
+      metadata.set(key, decodeURIComponent(field.slice(separator + 1)));
+    }
+    text = text.slice(end + 1);
+  }
+  return { metadata, rows: parseCsv(text) };
+}
+
 export function parseCsv(text) {
   const rows = [];
   let row = [];
@@ -62,17 +81,30 @@ export function writeCsv(rows) {
   return rows.map(row => row.map(escape).join(",")).join("\r\n") + "\r\n";
 }
 
+export function writeLocalization(rows, metadata, version, time = new Date().toISOString()) {
+  if (!version.trim()) throw new Error("Enter a version before downloading.");
+  const entries = [
+    ["version", encodeURIComponent(version.trim())],
+    ["time", time],
+    ...Array.from(metadata, ([key, value]) => [encodeURIComponent(key), encodeURIComponent(value)])
+      .filter(([key]) => key !== "version" && key !== "time")
+  ];
+  return "<" + entries.map(([key, value]) => key + ":" + value).join(",") + ">" + writeCsv(rows);
+}
+
 async function start() {
   const table = document.querySelector("#translations");
   const status = document.querySelector("#status");
   const add = document.querySelector("#add");
   const download = document.querySelector("#download");
+  const version = document.querySelector("#version");
   let dirty = false;
 
   try {
-    const response = await fetch(new URL("./default.csv", import.meta.url), { cache: "no-cache" });
+    const response = await fetch(new URL("./localization.csv", import.meta.url), { cache: "no-cache" });
     if (!response.ok) throw new Error("Could not load CSV (HTTP " + response.status + ").");
-    const [header, ...rows] = parseCsv(await response.text());
+    const { metadata, rows: [header, ...rows] } = parseLocalization(await response.text());
+    version.value = metadata.get("version") ?? version.value;
     table.style.minWidth = `${header.length * 6.5 + 9.5}rem`;
     const headings = table.tHead.insertRow();
     for (const column of ["Order", ...header, "Actions"]) {
@@ -211,7 +243,8 @@ async function start() {
         fitFields();
       }).observe(table);
     }
-    add.disabled = download.disabled = false;
+    add.disabled = download.disabled = version.disabled = false;
+    version.addEventListener("input", markDirty);
     status.textContent = rows.length + " translation " + (rows.length === 1 ? "key" : "keys") + " loaded.";
     add.addEventListener("click", () => {
       addRow(header.map(() => "")).focus();
@@ -220,11 +253,11 @@ async function start() {
     download.addEventListener("click", () => {
       try {
         const data = Array.from(body.rows, row => Array.from(row.querySelectorAll("textarea"), field => field.value));
-        const csv = writeCsv([header, ...data]);
+        const csv = writeLocalization([header, ...data], metadata, version.value);
         const url = URL.createObjectURL(new Blob(["\uFEFF", csv], { type: "text/csv;charset=utf-8" }));
         const link = document.createElement("a");
         link.href = url;
-        link.download = "default.csv";
+        link.download = "localization.csv";
         link.click();
         setTimeout(() => URL.revokeObjectURL(url), 1000);
         dirty = false;
