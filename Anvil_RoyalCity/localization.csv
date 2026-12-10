@@ -1,2 +1,337 @@
-<version:0.1a,time:2026-12-10T17:42:21.328Z>Key,en,vi,nl,fr,pt,ru,es-ES
-build,Build,Chơi,Test,,ABC,,
+﻿<version:0.1a,time:2026-12-10T20:15:55.464Z>Key,en,vi,nl,fr,pt,ru,es-ES
+build,Build,Chơi,Build,Build,Build,Build,Build
+building_number,No.{0},Số {0},Nr. {0},N° {0},Nº {0},№ {0},N.º {0}
+coming_soon,Coming Soon,Sắp ra mắt,Binnenkort,Bientôt,Em breve,Скоро,Próximamente
+full,Full,Đầy,Vol,Plein,Cheio,Полный,Lleno
+combo_multiplier,combo x{0},combo x{0},combo x{0},combo x{0},combo x{0},комбо x{0},combo x{0}
+color_building,{0} Building,Tòa nhà {0},Gebouw {0},Bâtiment {0},Edifício {0},Здание {0},Edificio {0}
+required_neighbors,Required neighbors:,Cần công trình liền kề:,Vereiste buren:,Voisins requis :,Vizinhos necessários:,Требуемые соседи:,Vecinos necesarios:
+no_required_neighbors,No required neighbors,Không cần công trình liền kề,Geen buren vereist,Aucun voisin requis,Sem vizinhos necessários,Соседи не требуются,Sin vecinos necesarios
+can_build_everywhere,"{0}
+can build everywhere","{0}
+có thể xây ở mọi nơi","{0}
+kan overal bouwen","{0}
+peut être construit partout","{0}
+pode ser construído em qualquer lugar","{0}
+можно строить где угодно","{0}
+se puede construir en cualquier lugar"
+complete_city_to_unlock_more,Complete City {0} to unlock more,Hoàn thành Thành phố {0} để mở thêm,Voltooi stad {0} voor meer,Terminez la ville {0} pour en débloquer plus,Conclua a cidade {0} para desbloquear mais,"Завершите город {0}, чтобы открыть больше",Completa la ciudad {0} para desbloquear más
+complete_city_to_unlock,Complete City {0} to unlock,Hoàn thành Thành phố {0} để mở khóa,Voltooi stad {0} om vrij te spelen,Terminez la ville {0} pour débloquer,Conclua a cidade {0} para desbloquear,"Завершите город {0}, чтобы открыть",Completa la ciudad {0} para desbloquear
+navigation_coming_soon,Coming Soon,Sắp ra mắt,Binnenkort,Bientôt,Em breve,Скоро,Próximamente
+pre_boosters_unlocked,"Pre-boosters unlocked!
+Tap {0} - your first one is FREE.","Đã mở vật phẩm hỗ trợ!
+Chạm {0} để dùng. Lần đầu MIỄN PHÍ.","Voorboosters ontgrendeld!
+Tik op {0}. De eerste is GRATIS.","Prébonus débloqués !
+Touchez {0}. Le premier est GRATUIT.","Pré-bônus desbloqueados!
+Toque em {0}. O primeiro é GRÁTIS.","Предбустеры открыты!
+Нажмите {0}. Первый БЕСПЛАТНО.","¡Potenciadores previos desbloqueados!
+Toca {0}. El primero es GRATIS."
+play_with_pre_booster,Great! Tap PLAY to start with {0} active.,Tuyệt! Chạm CHƠI để bắt đầu với {0}.,Mooi! Tik op SPELEN om te starten met {0}.,Super ! Touchez JOUER pour commencer avec {0}.,Ótimo! Toque em JOGAR para começar com {0}.,"Отлично! Нажмите ИГРАТЬ, чтобы начать с {0}.",¡Genial! Pulsa JUGAR para empezar con {0}.
+unlocks_at_city_level,Unlocks at City Level {0},Mở ở Cấp thành phố {0},Ontgrendelt op stadsniveau {0},Débloqué au niveau de ville {0},Desbloqueia no nível da cidade {0},Откроется на уровне города {0},Se desbloquea en el nivel de ciudad {0}
+not_enough_coins,Not enough coins,Không đủ xu,Niet genoeg munten,Pas assez de pièces,Moedas insuficientes,Недостаточно монет,No tienes suficientes monedas
+inventory_full,You can't hold more,Không thể chứa thêm,Je kunt niets meer dragen,Vous ne pouvez rien porter de plus,Você não pode carregar mais,Больше не поместится,No puedes llevar más
+not_available,Not available,Không khả dụng,Niet beschikbaar,Indisponible,Indisponível,Недоступно,No disponible
+booster_pack_title,{0} x{1},{0} x{1},{0} x{1},{0} x{1},{0} x{1},{0} x{1},{0} x{1}
+unlock_when_population,Unlock when population,Mở khóa khi dân số,Ontgrendel bij bevolking,Débloquer à la population,Desbloqueia com população,Открывается при населении,Desbloquear al alcanzar población
+reach_population,reach {0},đạt {0},bereik {0},atteindre {0},atingir {0},достигнет {0},alcanzar {0}
+nowhere_to_put_it_down,Nowhere to put it down,Không còn chỗ để đặt,Nergens om neer te zetten,Aucune place pour le poser,Sem espaço para colocar,Некуда поставить,No hay dónde colocarlo
+add_moves_to_keep_playing,Add {0} moves to keep playing!,Thêm {0} lượt để tiếp tục!,Voeg {0} zetten toe om door te spelen!,Ajoutez {0} coups pour continuer !,Adicione {0} jogadas para continuar!,"Добавьте {0} ходов, чтобы продолжить!",¡Añade {0} movimientos para seguir!
+out_of_lives,Out of Lives,Hết mạng,Geen levens meer,Plus de vies,Sem vidas,Жизни закончились,Sin vidas
+lives,Lives,Mạng,Levens,Vies,Vidas,Жизни,Vidas
+lives_full,Lives Full,Đầy mạng,Levens vol,Vies au maximum,Vidas cheias,Полный запас жизней,Vidas completas
+next_life_in,Next life in {0},Mạng tiếp theo sau {0},Volgend leven over {0},Prochaine vie dans {0},Próxima vida em {0},Следующая жизнь через {0},Próxima vida en {0}
+all_lives_available,You have all your lives!,Bạn đã có đủ mạng!,Je hebt al je levens!,Vous avez toutes vos vies !,Você tem todas as vidas!,У вас полный запас жизней!,¡Tienes todas tus vidas!
+max_floor,Max Floor,Tầng tối đa,Max. verdieping,Étage max.,Andar máx.,Макс. этаж,Piso máx.
+population_max,"Population
+Max {0}","Dân số
+Tối đa {0}","Bevolking
+Max. {0}","Population
+Max. {0}","População
+Máx. {0}","Население
+Макс. {0}","Población
+Máx. {0}"
+combo_max,"Max Combo
+Max {0}","Combo cao nhất
+Tối đa {0}","Max. combo
+Max. {0}","Combo max.
+Max. {0}","Combo máx.
+Máx. {0}","Макс. комбо
+Макс. {0}","Combo máx.
+Máx. {0}"
+city_upgraded,{0} upgraded to {1}!,{0} đã nâng cấp lên {1}!,{0} verbeterd naar {1}!,{0} amélioré en {1} !,{0} melhorado para {1}!,{0} улучшен до {1}!,¡{0} mejorado a {1}!
+your_city,Your city,Thành phố của bạn,Jouw stad,Votre ville,Sua cidade,Ваш город,Tu ciudad
+grow_your_population,Grow your population to reach new levels. Each level unlocks new buildings and a reward!,Tăng dân số để lên cấp mới. Mỗi cấp mở khóa công trình và phần thưởng!,Vergroot je bevolking voor nieuwe niveaus. Elk niveau ontgrendelt gebouwen en een beloning!,Augmentez votre population pour atteindre de nouveaux niveaux. Chaque niveau débloque des bâtiments et une récompense !,Aumente sua população para alcançar novos níveis. Cada nível libera edifícios e uma recompensa!,"Увеличивайте население, чтобы достигать новых уровней. Каждый уровень открывает здания и награду!",Aumenta tu población para alcanzar nuevos niveles. Cada nivel desbloquea edificios y una recompensa.
+vacant_lot,Vacant Lot,Lô đất trống,Leeg perceel,Terrain vacant,Lote vago,Свободный участок,Solar vacío
+building_will_unlock,This building will be unlocked,Công trình này sẽ được mở khóa,Dit gebouw wordt ontgrendeld,Ce bâtiment sera débloqué,Este edifício será desbloqueado,Это здание будет открыто,Este edificio se desbloqueará
+building_unlocks_at_city_level,"This building will be unlocked
+when your city reaches level {0}","Công trình mở khóa
+khi thành phố đạt cấp {0}","Dit gebouw wordt ontgrendeld
+bij stadsniveau {0}","Ce bâtiment sera débloqué
+au niveau de ville {0}","Este edifício será desbloqueado
+quando a cidade chegar ao nível {0}","Здание откроется,
+когда город достигнет уровня {0}","Este edificio se desbloqueará
+cuando la ciudad alcance el nivel {0}"
+tower_requirement_none_suffix, None, Không có, Geen, Aucun, Nenhum, Нет, Ninguno
+floor_count,{0} Floors,{0} tầng,{0} verdiepingen,{0} étages,{0} andares,{0} этажей,{0} pisos
+tap_to_drop,Tap to drop,Chạm để thả,Tik om te laten vallen,Touchez pour lâcher,Toque para soltar,"Нажмите, чтобы сбросить",Toca para soltar
+aim_for_perfect,Aim for Perfect,Căn chuẩn để đạt Hoàn hảo,Mik op Perfect,Visez le parfait,Mire no Perfeito,Стремитесь к идеалу,Apunta a Perfecto
+better_buildings_more_residents,"Better buildings, more residents","Công trình tốt hơn, thêm cư dân","Betere gebouwen, meer bewoners","De meilleurs bâtiments, plus d'habitants","Edifícios melhores, mais moradores","Лучше здания, больше жителей","Mejores edificios, más residentes"
+try_dropping_again,"Oops, it slipped! Try again, you can do it!","Ôi, trượt rồi! Thử lại nhé!","Oeps, mis! Probeer opnieuw!","Oups, ça a glissé ! Réessayez !","Ops, escorregou! Tente de novo!","Упс, соскользнуло! Попробуйте ещё!","¡Uy, se resbaló! ¡Inténtalo otra vez!"
+tap_to_place_building,Tap to place your new building,Chạm để đặt công trình mới,Tik om je nieuwe gebouw te plaatsen,Touchez pour placer votre bâtiment,Toque para posicionar seu edifício,"Нажмите, чтобы поставить здание",Toca para colocar tu nuevo edificio
+tap_build_to_start_next_building,"Tap Build to start your
+next building","Chạm Xây để bắt đầu
+công trình tiếp theo","Tik op Bouwen voor je
+volgende gebouw","Touchez Construire pour lancer
+votre prochain bâtiment","Toque em Construir para iniciar
+seu próximo edifício","Нажмите «Строить», чтобы начать
+следующее здание","Toca Construir para empezar
+tu próximo edificio"
+tower_completed,TOWER COMPLETED!,THÁP HOÀN THÀNH!,TOREN VOLTOOID!,TOUR TERMINÉE !,TORRE CONCLUÍDA!,БАШНЯ ПОСТРОЕНА!,¡TORRE COMPLETADA!
+game_over,GAME OVER,KẾT THÚC,GAME OVER,FIN DE PARTIE,FIM DE JOGO,ИГРА ОКОНЧЕНА,FIN DEL JUEGO
+result_floors,Floors: {0},Số tầng: {0},Verdiepingen: {0},Étages : {0},Andares: {0},Этажи: {0},Pisos: {0}
+result_population,Population: {0},Dân số: {0},Bevolking: {0},Population : {0},População: {0},Население: {0},Población: {0}
+result_max_combo,Max Combo: x{0},Combo cao nhất: x{0},Max. combo: x{0},Combo max. : x{0},Combo máx.: x{0},Макс. комбо: x{0},Combo máx.: x{0}
+result_best_score,Best Score: {0},Điểm cao nhất: {0},Beste score: {0},Meilleur score : {0},Melhor pontuação: {0},Лучший счёт: {0},Mejor puntuación: {0}
+app_version,App Version: {0},Phiên bản: {0},Appversie: {0},Version : {0},Versão: {0},Версия приложения: {0},Versión: {0}
+on,ON,ON,ON,ON,ON,ON,ON
+off,Off,Off,Off,Off,Off,Off,Off
+endless_best,Best: {0:N0},Kỷ lục: {0:N0},Beste: {0:N0},Record : {0:N0},Recorde: {0:N0},Рекорд: {0:N0},Récord: {0:N0}
+unlimited,Unlimited,Vô hạn,Onbeperkt,Illimité,Ilimitado,Без ограничений,Ilimitado
+endless_goal,Goal: {0},Mục tiêu: {0},Doel: {0},Objectif : {0},Meta: {0},Цель: {0},Objetivo: {0}
+floor_count_singular,{0} Floor,{0} tầng,{0} verdieping,{0} étage,{0} andar,{0} этаж,{0} piso
+unlocked_building,Unlocked Building,Công trình đã mở khóa,Ontgrendeld gebouw,Bâtiment débloqué,Edifício desbloqueado,Здание открыто,Edificio desbloqueado
+city_level,City Level {0},Cấp thành phố {0},Stadsniveau {0},Niveau de ville {0},Nível da cidade {0},Уровень города {0},Nivel de ciudad {0}
+population_reached,Population Reached: {0},Dân số đạt: {0},Bevolking bereikt: {0},Population atteinte : {0},População alcançada: {0},Достигнуто население: {0},Población alcanzada: {0}
+locked_city_level,Locked (City Lv.{0}),Đã khóa (Cấp TP. {0}),Vergrendeld (Stad niv. {0}),Verrouillé (Ville niv. {0}),Bloqueado (Cidade nv. {0}),Закрыто (ур. города {0}),Bloqueado (Ciudad niv. {0})
+locked,Locked,Đã khóa,Vergrendeld,Verrouillé,Bloqueado,Закрыто,Bloqueado
+no_legal_plot_needs,No Legal Plot — Needs {0},Không có ô hợp lệ — cần {0},Geen geldig perceel — vereist {0},Aucune parcelle valide — requis : {0},Sem lote válido — requer {0},Нет подходящего участка — нужно {0},No hay parcela válida — necesita {0}
+placeable_on_any_plot,Placeable on any plot,Đặt được trên mọi ô đất,Plaatsbaar op elk perceel,Plaçable sur toute parcelle,Pode ser colocado em qualquer lote,Можно разместить на любом участке,Se puede colocar en cualquier parcela
+requires_adjacent,Requires adjacent: {0},Cần liền kề: {0},Vereist aangrenzend: {0},Nécessite à côté : {0},Requer adjacente: {0},Требуется рядом: {0},Requiere adyacente: {0}
+building_select_title,{0} Lv.{1} — {2} ({3} Floors),{0} Cấp {1} — {2} ({3} tầng),{0} niv. {1} — {2} ({3} verdiepingen),{0} niv. {1} — {2} ({3} étages),{0} nv. {1} — {2} ({3} andares),{0} ур. {1} — {2} ({3} этажа),{0} niv. {1} — {2} ({3} pisos)
+none,None,Không,Geen,Aucun,Nenhum,Нет,Ninguno
+level_number,Level {0},Cấp {0},Niveau {0},Niveau {0},Nível {0},Уровень {0},Nivel {0}
+city_name_label,City {0},Thành phố {0},Stad {0},Ville {0},Cidade {0},Город {0},Ciudad {0}
+building_name_and_floors,"{0}
+{1} Floors","{0}
+{1} tầng","{0}
+{1} verdiepingen","{0}
+{1} étages","{0}
+{1} andares","{0}
+{1} этажей","{0}
+{1} pisos"
+unlocked_early_district,"Unlocked Early
+{0}","Mở khóa sớm
+{0}","Vroeg ontgrendeld
+{0}","Débloqué en avance
+{0}","Desbloqueado antes
+{0}","Открыто заранее
+{0}","Desbloqueado antes
+{0}"
+new_district,"New District
+{0}","Quận mới
+{0}","Nieuwe wijk
+{0}","Nouveau quartier
+{0}","Novo distrito
+{0}","Новый район
+{0}","Nuevo distrito
+{0}"
+coin_count,{0} Coins,{0} xu,{0} munten,{0} pièces,{0} moedas,{0} монет,{0} monedas
+held_building_title,{0} Lv.{1} — {2},{0} Cấp {1} — {2},{0} niv. {1} — {2},{0} niv. {1} — {2},{0} nv. {1} — {2},{0} ур. {1} — {2},{0} niv. {1} — {2}
+placing_building,PLACING: {0}  |  +{1:N0} Pop,ĐANG ĐẶT: {0}  |  +{1:N0} dân,PLAATSEN: {0}  |  +{1:N0} inwoners,PLACEMENT : {0}  |  +{1:N0} hab.,POSICIONANDO: {0}  |  +{1:N0} hab.,РАЗМЕЩЕНИЕ: {0}  |  +{1:N0} жителей,COLOCANDO: {0}  |  +{1:N0} hab.
+switch_area_to_place_building,No legal plot in this area! Switch area to place this building.,Khu vực này không có ô hợp lệ! Hãy chuyển khu vực để đặt công trình.,Geen geldig perceel hier! Wissel van gebied om dit gebouw te plaatsen.,Aucune parcelle valide ici ! Changez de zone pour placer ce bâtiment.,Não há lote válido nesta área! Mude de área para posicionar o edifício.,"Здесь нет подходящего участка! Смените район, чтобы разместить здание.",¡No hay parcela válida aquí! Cambia de zona para colocar el edificio.
+choose_a_plot,Tap or drag on the city to choose a plot.,Chạm hoặc kéo trên thành phố để chọn ô đất.,Tik of sleep op de stad om een perceel te kiezen.,Touchez ou faites glisser sur la ville pour choisir une parcelle.,Toque ou arraste na cidade para escolher um lote.,"Нажмите или перетащите по городу, чтобы выбрать участок.",Toca o arrastra en la ciudad para elegir una parcela.
+confirm_plot,"Drag the preview or tap another plot, then confirm.","Kéo hình xem trước hoặc chạm ô khác, rồi xác nhận.",Sleep de preview of tik op een ander perceel en bevestig.,"Déplacez l’aperçu ou touchez une autre parcelle, puis confirmez.",Arraste a prévia ou toque em outro lote e confirme.,"Перетащите предпросмотр или выберите другой участок, затем подтвердите.",Arrastra la vista previa o toca otra parcela y confirma.
+skip_neighbour_rule,Same colour: watch a video to skip the neighbour rule.,Cùng màu: xem video để bỏ qua quy tắc liền kề.,Zelfde kleur: bekijk een video om de burenregel over te slaan.,Même couleur : regardez une vidéo pour ignorer la règle de voisinage.,Mesma cor: assista a um vídeo para ignorar a regra de vizinhança.,"Тот же цвет: посмотрите видео, чтобы пропустить правило соседства.",Mismo color: mira un vídeo para saltarte la regla de vecinos.
+cannot_place_here_title,CANNOT PLACE HERE,KHÔNG THỂ ĐẶT Ở ĐÂY,KAN HIER NIET PLAATSEN,PLACEMENT IMPOSSIBLE,NÃO É POSSÍVEL COLOCAR,НЕЛЬЗЯ РАЗМЕСТИТЬ,NO SE PUEDE COLOCAR AQUÍ
+population_change_replace,POPULATION CHANGE (REPLACE),THAY ĐỔI DÂN SỐ (THAY THẾ),BEVOLKINGSWIJZIGING (VERVANGEN),ÉVOLUTION DE LA POPULATION (REMPLACEMENT),ALTERAÇÃO DA POPULAÇÃO (SUBSTITUIR),ИЗМЕНЕНИЕ НАСЕЛЕНИЯ (ЗАМЕНА),CAMBIO DE POBLACIÓN (REEMPLAZO)
+population_change,POPULATION CHANGE,THAY ĐỔI DÂN SỐ,BEVOLKINGSWIJZIGING,ÉVOLUTION DE LA POPULATION,ALTERAÇÃO DA POPULAÇÃO,ИЗМЕНЕНИЕ НАСЕЛЕНИЯ,CAMBIO DE POBLACIÓN
+not_applied,NOT APPLIED,CHƯA ÁP DỤNG,NIET TOEGEPAST,NON APPLIQUÉ,NÃO APLICADO,НЕ ПРИМЕНЕНО,NO APLICADO
+plot_already_occupied,Plot is already occupied!,Ô đất đã có công trình!,Perceel is al bezet!,La parcelle est déjà occupée !,O lote já está ocupado!,Участок уже занят!,¡La parcela ya está ocupada!
+missing_adjacent_colour,Missing adjacent colour: {0},Thiếu màu liền kề: {0},Ontbrekende aangrenzende kleur: {0},Couleur adjacente manquante : {0},Cor adjacente ausente: {0},Не хватает соседнего цвета: {0},Falta el color adyacente: {0}
+outside_active_city_area,Outside the active city area!,Ngoài khu vực thành phố hiện tại!,Buiten het actieve stadsgebied!,Hors de la zone urbaine active !,Fora da área ativa da cidade!,За пределами активной зоны города!,¡Fuera del área activa de la ciudad!
+cannot_place_here,Cannot place here!,Không thể đặt ở đây!,Kan hier niet plaatsen!,Impossible de placer ici !,Não é possível colocar aqui!,Здесь нельзя разместить!,¡No se puede colocar aquí!
+population_gain,+{0:N0} POPULATION,+{0:N0} DÂN,+{0:N0} INWONERS,+{0:N0} HABITANTS,+{0:N0} HABITANTES,+{0:N0} ЖИТЕЛЕЙ,+{0:N0} HABITANTES
+population_loss,-{0:N0} POPULATION,-{0:N0} DÂN,-{0:N0} INWONERS,-{0:N0} HABITANTS,-{0:N0} HABITANTES,-{0:N0} ЖИТЕЛЕЙ,-{0:N0} HABITANTES
+no_population_change,NO POPULATION CHANGE,KHÔNG ĐỔI DÂN SỐ,GEEN BEVOLKINGSWIJZIGING,AUCUN CHANGEMENT DE POPULATION,SEM ALTERAÇÃO NA POPULAÇÃO,НАСЕЛЕНИЕ НЕ ИЗМЕНИЛОСЬ,SIN CAMBIO DE POBLACIÓN
+required_neighbour,Required Neighbour,Công trình liền kề bắt buộc,Vereiste buur,Voisin requis,Vizinho necessário,Требуемый сосед,Vecino necesario
+building_color_level,{0} Lv.{1},{0} Cấp {1},{0} niv. {1},{0} niv. {1},{0} nv. {1},{0} ур. {1},{0} niv. {1}
+district,District,Quận,Wijk,Quartier,Distrito,Район,Distrito
+ads,ADS,QUẢNG CÁO,ADVERTENTIES,PUB,ANÚNCIOS,РЕКЛАМА,ANUNCIOS
+select_tower,Select Tower,Chọn tháp,Kies toren,Choisir la tour,Selecionar torre,Выбрать башню,Elegir torre
+free,Free,Miễn phí,Gratis,Gratuit,Grátis,Бесплатно,Gratis
+use,Use,Dùng,Gebruiken,Utiliser,Usar,Использовать,Usar
+buy,Buy,Mua,Kopen,Acheter,Comprar,Купить,Comprar
+bonus_5s,+5s,+5 giây,+5 sec,+5 s,+5 s,+5 сек,+5 s
+combo_x3,Combo x3,Combo x3,Combo x3,Combo x3,Combo x3,Комбо x3,Combo x3
+hammer,Hammer,Búa,Hamer,Marteau,Martelo,Молот,Martillo
+tap_to_continue,Tap to Continue,Chạm để tiếp tục,Tik om door te gaan,Touchez pour continuer,Toque para continuar,"Нажмите, чтобы продолжить",Toca para continuar
+tap_to_select_it,Tap to select it!,Chạm để chọn!,Tik om te kiezen!,Touchez pour sélectionner !,Toque para selecionar!,"Нажмите, чтобы выбрать!",¡Toca para seleccionarlo!
+game_paused,GAME PAUSED,ĐÃ TẠM DỪNG,SPEL GEPAUZEERD,JEU EN PAUSE,JOGO PAUSADO,ИГРА НА ПАУЗЕ,JUEGO EN PAUSA
+resume,RESUME,TIẾP TỤC,HERVATTEN,REPRENDRE,RETOMAR,ПРОДОЛЖИТЬ,REANUDAR
+restart,RESTART,CHƠI LẠI,OPNIEUW,RECOMMENCER,REINICIAR,ЗАНОВО,REINICIAR
+main_menu,MAIN MENU,MENU CHÍNH,HOOFDMENU,MENU PRINCIPAL,MENU PRINCIPAL,ГЛАВНОЕ МЕНЮ,MENÚ PRINCIPAL
+play_again,PLAY AGAIN,CHƠI LẠI,OPNIEUW SPELEN,REJOUER,JOGAR NOVAMENTE,ИГРАТЬ СНОВА,VOLVER A JUGAR
+select_building_to_construct,SELECT BUILDING TO CONSTRUCT,CHỌN CÔNG TRÌNH ĐỂ XÂY,KIES EEN GEBOUW,CHOISIR UN BÂTIMENT,ESCOLHA UM EDIFÍCIO,ВЫБЕРИТЕ ЗДАНИЕ,ELIGE UN EDIFICIO
+back_to_city,BACK TO CITY,VỀ THÀNH PHỐ,TERUG NAAR STAD,RETOUR À LA VILLE,VOLTAR À CIDADE,НАЗАД В ГОРОД,VOLVER A LA CIUDAD
+switch_area,Switch Area,Đổi khu vực,Gebied wisselen,Changer de zone,Trocar de área,Сменить район,Cambiar de zona
+put_down,Put Down,Đặt xuống,Neerzetten,Poser,Colocar,Поставить,Colocar
+cities,Cities,Thành phố,Steden,Villes,Cidades,Города,Ciudades
+top,Top,Trên,Boven,Haut,Topo,Верх,Arriba
+bottom,Bottom,Dưới,Onder,Bas,Baixo,Низ,Abajo
+endless_mode,Endless Mode,Chế độ vô tận,Eindeloze modus,Mode infini,Modo infinito,Бесконечный режим,Modo infinito
+play,Play,Chơi,Spelen,Jouer,Jogar,Играть,Jugar
+settings,Settings,Cài đặt,Instellingen,Paramètres,Configurações,Настройки,Ajustes
+music,Music,Nhạc,Muziek,Musique,Música,Музыка,Música
+sound,Sound,Âm thanh,Geluid,Son,Som,Звук,Sonido
+vibration,Vibration,Rung,Trillen,Vibration,Vibração,Вибрация,Vibración
+shop,Shop,Cửa hàng,Winkel,Boutique,Loja,Магазин,Tienda
+home,Home,Trang chủ,Home,Accueil,Início,Главная,Inicio
+endless,Endless,Vô tận,Eindeloos,Infini,Infinito,Бесконечный,Infinito
+district_unlocked,District Unlocked!,Đã mở khóa quận!,Wijk ontgrendeld!,Quartier débloqué !,Distrito desbloqueado!,Район открыт!,¡Distrito desbloqueado!
+brooklyn,Brooklyn,Brooklyn,Brooklyn,Brooklyn,Brooklyn,Бруклин,Brooklyn
+city_progression,City Progression,Tiến trình thành phố,Stadsvoortgang,Progression de la ville,Progresso da cidade,Развитие города,Progreso de la ciudad
+new_york,New York,New York,New York,New York,Nova York,Нью-Йорк,Nueva York
+continue,Continue,Tiếp tục,Doorgaan,Continuer,Continuar,Продолжить,Continuar
+goal,Goal:,Mục tiêu:,Doel:,Objectif :,Meta:,Цель:,Objetivo:
+select_pre_boosters,Select Pre-Boosters:,Chọn hỗ trợ đầu màn:,Kies voorboosters:,Choisir les prébonus :,Selecione pré-bônus:,Выберите предбустеры:,Elige potenciadores previos:
+build_a_building,Build A Building,Xây công trình,Bouw een gebouw,Construire un bâtiment,Construir edifício,Построить здание,Construir un edificio
+select_booster,Select Booster:,Chọn hỗ trợ:,Kies booster:,Choisir un bonus :,Selecione bônus:,Выберите бустер:,Elige potenciador:
+select_tower_label,Select Tower:,Chọn tháp:,Kies toren:,Choisir la tour :,Selecionar torre:,Выберите башню:,Elegir torre:
+you_can_select_these_boosters_to_start_the_level_with_them,"You can select these boosters
+to start the level with them!","Bạn có thể chọn hỗ trợ này
+để bắt đầu màn chơi!","Je kunt deze boosters kiezen
+om het level ermee te starten!","Vous pouvez choisir ces bonus
+pour commencer le niveau avec !","Você pode escolher estes bônus
+para iniciar a fase com eles!","Выберите эти бустеры,
+чтобы начать уровень с ними!","¡Puedes elegir estos potenciadores
+para empezar el nivel con ellos!"
+continue_label,Continue?,Tiếp tục?,Doorgaan?,Continuer ?,Continuar?,Продолжить?,¿Continuar?
+play_on,Play On,Chơi tiếp,Doorgaan met spelen,Continuer,Continuar jogando,Продолжить игру,Seguir jugando
+refill,Refill,Hồi đầy,Aanvullen,Recharger,Recarregar,Пополнить,Recargar
+failed,Failed,Thất bại,Mislukt,Échec,Falhou,Провал,Fallido
+level_failed,Level Failed!,Màn chơi thất bại!,Level mislukt!,Niveau échoué !,Fase perdida!,Уровень провален!,¡Nivel fallido!
+you_will_lose_1_life,You will lose 1 Life!,Bạn sẽ mất 1 mạng!,Je verliest 1 leven!,Vous perdrez 1 vie !,Você perderá 1 vida!,Вы потеряете 1 жизнь!,¡Perderás 1 vida!
+try_again,Try Again,Thử lại,Opnieuw,Réessayer,Tentar novamente,Повторить,Reintentar
+are_you_sure,Are You Sure?,Bạn chắc chứ?,Weet je het zeker?,Êtes-vous sûr ?,Tem certeza?,Вы уверены?,¿Seguro?
+quit,Quit,Thoát,Afsluiten,Quitter,Sair,Выйти,Salir
+remove,Remove?,Xóa?,Verwijderen?,Supprimer ?,Remover?,Удалить?,¿Eliminar?
+confirm,Confirm,Xác nhận,Bevestigen,Confirmer,Confirmar,Подтвердить,Confirmar
+replace,Replace?,Thay thế?,Vervangen?,Remplacer ?,Substituir?,Заменить?,¿Reemplazar?
+new_cities,New Cities,Thành phố mới,Nieuwe steden,Nouvelles villes,Novas cidades,Новые города,Nuevas ciudades
+unlock,Unlock,Mở khóa,Ontgrendelen,Débloquer,Desbloquear,Открыть,Desbloquear
+complete,Complete,Hoàn thành,Voltooien,Terminer,Concluir,Завершить,Completar
+congrats,Congrats!,Chúc mừng!,Gefeliciteerd!,Bravo !,Parabéns!,Поздравляем!,¡Felicidades!
+congratulation,Congratulation!,Chúc mừng!,Gefeliciteerd!,Félicitations !,Parabéns!,Поздравляем!,¡Enhorabuena!
+city,City,Thành phố,Stad,Ville,Cidade,Город,Ciudad
+world,World,Thế giới,Wereld,Monde,Mundo,Мир,Mundo
+blocks_already_full,Your blocks are already full,Các khối đã đầy,Je blokken zijn al vol,Vos blocs sont déjà pleins,Seus blocos já estão cheios,Ваши блоки уже заполнены,Tus bloques ya están llenos
+top_floors_already_perfect,The top floors are already perfect,Các tầng trên đã hoàn hảo,De bovenste verdiepingen zijn al perfect,Les étages supérieurs sont déjà parfaits,Os andares superiores já estão perfeitos,Верхние этажи уже идеальны,Los pisos superiores ya están perfectos
+build_minimum_floors,Build at least {0} floors first,Hãy xây ít nhất {0} tầng trước,Bouw eerst minstens {0} verdiepingen,Construisez d'abord au moins {0} étages,Construa pelo menos {0} andares primeiro,Сначала постройте не менее {0} этажей,Construye primero al menos {0} pisos
+booster_unavailable_right_now,Not available right now,Hiện chưa khả dụng,Nu niet beschikbaar,Indisponible pour le moment,Indisponível no momento,Сейчас недоступно,No disponible ahora
+place_building_first,Place your building first,Hãy đặt công trình trước,Plaats eerst je gebouw,Placez d'abord votre bâtiment,Coloque seu edifício primeiro,Сначала разместите здание,Coloca primero tu edificio
+no_lives_next_life_in,No lives left! Next life in {0},Hết mạng! Mạng tiếp theo sau {0},Geen levens meer! Volgend leven over {0},Plus de vies ! Prochaine dans {0},Sem vidas! Próxima em {0},Жизни закончились! Следующая через {0},¡Sin vidas! Próxima en {0}
+video_unavailable,Video not available right now,Video hiện chưa khả dụng,Video nu niet beschikbaar,Vidéo indisponible pour le moment,Vídeo indisponível no momento,Видео сейчас недоступно,Vídeo no disponible ahora
+result_floors_target,Floors: {0} / {1},Tầng: {0} / {1},Verdiepingen: {0} / {1},Étages : {0} / {1},Andares: {0} / {1},Этажи: {0} / {1},Pisos: {0} / {1}
+perfect_feedback,PERFECT!,HOÀN HẢO!,PERFECT!,PARFAIT !,PERFEITO!,ИДЕАЛЬНО!,¡PERFECTO!
+good_feedback,GOOD,TỐT,GOED,BIEN,BOM,ХОРОШО,BIEN
+cool_feedback,COOL,ĐẸP!,GAaf!,SUPER !,LEGAL!,КРУТО!,¡GENIAL!
+bad_feedback,BAD,TỆ,SLECHT,MAUVAIS,RUIM,ПЛОХО,MAL
+profile_edit_profile,Edit profile,Sửa hồ sơ,Profiel bewerken,Modifier le profil,Editar perfil,Изменить профиль,Editar perfil
+profile_avatar,Avatar,Ảnh đại diện,Avatar,Avatar,Avatar,Аватар,Avatar
+profile_frame,Frame,Khung,Kader,Cadre,Moldura,Рамка,Marco
+profile_name,Name,Tên,Naam,Nom,Nome,Имя,Nombre
+profile_save,Save,Lưu,Opslaan,Enregistrer,Salvar,Сохранить,Guardar
+profile_level,Level,Cấp,Niveau,Niveau,Nível,Уровень,Nivel
+profile_statistics,Statistics,Thống kê,Statistieken,Statistiques,Estatísticas,Статистика,Estadísticas
+profile_title,"Profile
+","Hồ sơ
+","Profiel
+","Profil
+","Perfil
+","Профиль
+","Perfil
+"
+profile_name_placeholder,Enter your name,Nhập tên,Voer je naam in,Entrez votre nom,Digite seu nome,Введите имя,Introduce tu nombre
+profile_total_buildings,Total Buildings,Tổng công trình,Totaal gebouwen,Bâtiments au total,Total de edifícios,Всего зданий,Edificios totales
+profile_max_combo,Max Combo,Combo cao nhất,Max. combo,Combo max.,Combo máx.,Макс. комбо,Combo máx.
+profile_highest_occupant,Highest Occupant,Cư dân cấp cao nhất,Hoogste bewoner,Habitant le plus élevé,Morador de nível mais alto,Житель высшего уровня,Residente de mayor nivel
+profile_districts_unlocked,Districts Unlocked,Quận đã mở,Ontgrendelde wijken,Quartiers débloqués,Distritos desbloqueados,Открытые районы,Distritos desbloqueados
+profile_cities_unlocked,Cities Unlocked,Thành phố đã mở,Ontgrendelde steden,Villes débloquées,Cidades desbloqueadas,Открытые города,Ciudades desbloqueadas
+profile_endless_highest_floor,Endless Highest Floor,Tầng cao nhất vô tận,Hoogste verdieping eindeloos,Étage max. en infini,Andar máximo no infinito,Макс. этаж в бесконечном режиме,Piso máximo en infinito
+profile_name_length_error,Use 3 to 15 characters.,Dùng từ 3 đến 15 ký tự.,Gebruik 3 tot 15 tekens.,Utilisez 3 à 15 caractères.,Use de 3 a 15 caracteres.,Используйте от 3 до 15 символов.,Usa de 3 a 15 caracteres.
+profile_name_characters_error,"Use letters, numbers, _ or -.","Dùng chữ, số, _ hoặc -.","Gebruik letters, cijfers, _ of -.","Utilisez lettres, chiffres, _ ou -.","Use letras, números, _ ou -.","Используйте буквы, цифры, _ или -.","Usa letras, números, _ o -."
+newyork_citylevelname_1,Isolated Settlement,Khu định cư biệt lập,Afgelegen nederzetting,Colonie isolée,Povoado isolado,Изолированное поселение,Asentamiento aislado
+newyork_citylevelname_2,Tiny Hamlet,Thôn rất nhỏ,Piepklein gehucht,Tout petit hameau,Vilarejo minúsculo,Крошечный хутор,Aldea diminuta
+newyork_citylevelname_3,Hamlet,Thôn,Gehucht,Hameau,Vilarejo,Посёлок,Aldea
+newyork_citylevelname_4,Small Village,Làng nhỏ,Klein dorp,Petit village,Vila pequena,Маленькая деревня,Pueblo pequeño
+newyork_citylevelname_5,Village,Làng,Dorp,Village,Vila,Деревня,Pueblo
+newyork_citylevelname_6,Large Village,Làng lớn,Groot dorp,Grand village,Vila grande,Большая деревня,Pueblo grande
+newyork_citylevelname_7,Small Town,Thị trấn nhỏ,Kleine stad,Petite ville,Cidade pequena,Маленький городок,Villa pequeña
+newyork_citylevelname_8,Town,Thị trấn,Stad,Ville,Cidade,Городок,Villa
+newyork_citylevelname_9,Large Town,Thị trấn lớn,Grote stad,Grande ville,Cidade grande,Большой городок,Villa grande
+newyork_citylevelname_10,Small City,Thành phố nhỏ,Kleine stad,Petite cité,Cidade pequena,Малый город,Ciudad pequeña
+newyork_citylevelname_11,City,Thành phố,Stad,Ville,Cidade,Город,Ciudad
+newyork_citylevelname_12,Large City,Thành phố lớn,Grote stad,Grande ville,Cidade grande,Большой город,Ciudad grande
+newyork_citylevelname_13,Regional Hub,Trung tâm vùng,Regionaal centrum,Pôle régional,Centro regional,Региональный центр,Centro regional
+newyork_citylevelname_14,Provincial Capital,Tỉnh lỵ,Provinciehoofdstad,Capitale provinciale,Capital provincial,Столица провинции,Capital provincial
+newyork_citylevelname_15,Metropolitan City,Đô thị lớn,Metropool,Grande métropole,Metrópole,Крупный мегаполис,Gran metrópolis
+newyork_citylevelname_16,Regional Capital,Thủ phủ vùng,Regionale hoofdstad,Capitale régionale,Capital regional,Столица региона,Capital regional
+newyork_citylevelname_17,Metropolis,Đại đô thị,Metropool,Métropole,Metrópole,Мегаполис,Metrópolis
+newyork_citylevelname_18,National Capital,Thủ đô quốc gia,Nationale hoofdstad,Capitale nationale,Capital nacional,Столица страны,Capital nacional
+newyork_citylevelname_19,Megacity,Siêu đô thị,Megastad,Mégapole,Megacidade,Мегаполис,Megaciudad
+newyork_citylevelname_20,Global Megacity,Siêu đô thị toàn cầu,Wereldmegastad,Mégapole mondiale,Megacidade global,Глобальный мегаполис,Megaciudad global
+newyork_citylevelname_21,Continental Hub,Trung tâm châu lục,Continentaal centrum,Pôle continental,Centro continental,Континентальный центр,Centro continental
+newyork_citylevelname_22,World Capital,Thủ đô thế giới,Wereldhoofdstad,Capitale mondiale,Capital mundial,Столица мира,Capital mundial
+newyork_citylevelname_23,Ecumenopolis,Thành phố toàn cầu,Wereldstad,Écumenopolis,Ecumenópolis,Экуменополис,Ecumenópolis
+newyork_citylevelname_24,Planetary Megacity,Siêu đô thị hành tinh,Planetaire megastad,Mégapole planétaire,Megacidade planetária,Планетарный мегаполис,Megaciudad planetaria
+shop_daily_limit,Daily limit: {0}/{1},Giới hạn ngày: {0}/{1},Daglimiet: {0}/{1},Limite quotidienne : {0}/{1},Limite diária: {0}/{1},Дневной лимит: {0}/{1},Límite diario: {0}/{1}
+shop_reward_count,x{0},x{0},x{0},x{0},x{0},x{0},x{0}
+shop_yes,Yes,Có,Ja,Oui,Sim,Да,Sí
+shop_no,No,Không,Nee,Non,Não,Нет,No
+shop_ok,OK,OK,OK,OK,OK,ОК,OK
+shop_cancel,Cancel,Hủy,Annuleren,Annuler,Cancelar,Отмена,Cancelar
+shop_store_connection_failed,"Connection with store failed 
+ Try again later","Kết nối cửa hàng thất bại
+Thử lại sau","Verbinding met winkel mislukt
+Probeer later opnieuw","Échec de connexion à la boutique
+Réessayez plus tard","Falha ao conectar à loja
+Tente novamente mais tarde","Не удалось подключиться к магазину
+Повторите позже","Error al conectar con la tienda
+Inténtalo más tarde"
+shop_purchase_failed,"Purchase failed, try again later","Mua hàng thất bại, thử lại sau","Aankoop mislukt, probeer later opnieuw","Achat échoué, réessayez plus tard","Falha na compra, tente novamente","Покупка не удалась, попробуйте позже","Compra fallida, inténtalo más tarde"
+shop_confirm,Confirm,Xác nhận,Bevestigen,Confirmer,Confirmar,Подтвердить,Confirmar
+shop_not_enough_coins,Not enough coins!,Không đủ xu!,Niet genoeg munten!,Pas assez de pièces !,Moedas insuficientes!,Недостаточно монет!,¡No tienes suficientes monedas!
+shop_purchase_question,Do you want to purchase this item?,Bạn muốn mua vật phẩm này?,Wil je dit item kopen?,Voulez-vous acheter cet objet ?,Deseja comprar este item?,Купить этот предмет?,¿Quieres comprar este objeto?
+shop_ads_not_ready,Ads not ready,Quảng cáo chưa sẵn sàng,Advertenties niet klaar,Publicités indisponibles,Anúncios indisponíveis,Реклама не готова,Anuncios no disponibles
+shop_free,FREE,MIỄN PHÍ,GRATIS,GRATUIT,GRÁTIS,БЕСПЛАТНО,GRATIS
+shop_title,Shop,Cửa hàng,Winkel,Boutique,Loja,Магазин,Tienda
+shop_unlock_chapter_3,Reach <color=#fde31d>chapter 3</color> to unlock,Đạt <color=#fde31d>Chương 3</color> để mở khóa,Bereik <color=#fde31d>hoofdstuk 3</color> om te ontgrendelen,Atteignez le <color=#fde31d>chapitre 3</color> pour débloquer,Chegue ao <color=#fde31d>capítulo 3</color> para desbloquear,"Достигните <color=#fde31d>главы 3</color>, чтобы открыть",Alcanza el <color=#fde31d>capítulo 3</color> para desbloquear
+shop_reward_title,Congratulation,Chúc mừng,Gefeliciteerd,Félicitations,Parabéns,Поздравляем,Enhorabuena
+shop_rewards_message,Here are your rewards!,Đây là phần thưởng của bạn!,Dit zijn je beloningen!,Voici vos récompenses !,Aqui estão suas recompensas!,Вот ваши награды!,¡Aquí están tus recompensas!
+shop_tap_to_claim,Tap to Claim,Chạm để nhận,Tik om te claimen,Touchez pour récupérer,Toque para resgatar,"Нажмите, чтобы получить",Toca para reclamar
+shop_loading,Loading...,Đang tải...,Laden...,Chargement...,Carregando...,Загрузка...,Cargando...
+shop_confirmation_title,Question?,Xác nhận?,Vraag?,Confirmer ?,Confirmar?,Вопрос?,¿Confirmar?
+shop_title_upper,SHOP,CỬA HÀNG,WINKEL,BOUTIQUE,LOJA,МАГАЗИН,TIENDA
+shop_unlock_level_21,Reach <color=#fde31d>Level 21</color> to unlock,Đạt <color=#fde31d>Cấp 21</color> để mở khóa,Bereik <color=#fde31d>niveau 21</color> om te ontgrendelen,Atteignez le <color=#fde31d>niveau 21</color> pour débloquer,Chegue ao <color=#fde31d>nível 21</color> para desbloquear,"Достигните <color=#fde31d>уровня 21</color>, чтобы открыть",Alcanza el <color=#fde31d>nivel 21</color> para desbloquear
+shop_entry_golden_treasure,Golden Treasure,Kho báu vàng,Gouden schat,Trésor doré,Tesouro dourado,Золотое сокровище,Tesoro dorado
+shop_group_special_offers,Special Offers,Ưu đãi đặc biệt,Speciale aanbiedingen,Offres spéciales,Ofertas especiais,Спецпредложения,Ofertas especiales
+shop_group_limited_time_offers,Limited Time Offers,Ưu đãi có thời hạn,Tijdelijke aanbiedingen,Offres à durée limitée,Ofertas por tempo limitado,Предложения ограничены по времени,Ofertas por tiempo limitado
+shop_entry_platinum_treasure,Platinum Treasure,Kho báu bạch kim,Platinenschat,Trésor de platine,Tesouro de platina,Платиновое сокровище,Tesoro de platino
+shop_group_daily_offers,Daily Offers,Ưu đãi hằng ngày,Dagaanbiedingen,Offres quotidiennes,Ofertas diárias,Ежедневные предложения,Ofertas diarias
+shop_entry_special_offer,Special Offer,Ưu đãi đặc biệt,Speciale aanbieding,Offre spéciale,Oferta especial,Спецпредложение,Oferta especial
+shop_entry_daily_ads_break,Daily Ads Break,Lượt xem quảng cáo hằng ngày,Dagelijkse advertentiepauze,Pause pub quotidienne,Pausa diária de anúncios,Ежедневная рекламная пауза,Pausa diaria de anuncios
+shop_entry_blocker,Blocker,Vật cản,Blokkade,Obstacle,Bloqueador,Препятствие,Obstáculo
+shop_group_coin_shop,Coin Shop,Cửa hàng xu,Muntenwinkel,Boutique de pièces,Loja de moedas,Магазин монет,Tienda de monedas
+shop_entry_clock,Clock,Đồng hồ,Klok,Horloge,Relógio,Часы,Reloj
+shop_entry_hammer,Hammer,Búa,Hamer,Marteau,Martelo,Молот,Martillo
+shop_entry_accuration,Accuration,Độ chính xác,Nauwkeurigheid,Précision,Precisão,Точность,Precisión
+shop_entry_stability,Stability,Độ ổn định,Stabiliteit,Stabilité,Estabilidade,Устойчивость,Estabilidad
+shop_group_coin_packs,Coin Packs,Gói xu,Muntenbundels,Packs de pièces,Pacotes de moedas,Наборы монет,Paquetes de monedas
+shop_entry_combo_cooldown,Combo Cooldown,Hồi chiêu combo,Combo-afkoeling,Recharge du combo,Recarga do combo,Перезарядка комбо,Enfriamiento de combo
+shop_entry_steadiness,Steadiness,Độ vững,Standvastigheid,Stabilité,Firmeza,Устойчивость,Firmeza
+shop_duration_hours,{0}h,{0} giờ,{0} u,{0} h,{0} h,{0} ч,{0} h
+shop_duration_minutes,{0}m,{0} phút,{0} min,{0} min,{0} min,{0} мин,{0} min
+shop_duration_seconds,{0}s,{0} giây,{0} sec,{0} s,{0} s,{0} сек,{0} s
+pre_booster_timer_description,Increase 50% combo duration,Tăng 50% thời gian duy trì combo.,,,,,
+pre_booster_accuration_description,Perfect zone 5% to 10%.,Mở rộng vùng Hoàn hảo từ 5% lên 10%.,,,,,
+pre_booster_stability_description,Tower sway -50%.,Giảm 50% độ rung lắc của tháp.,,,,,
